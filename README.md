@@ -3,7 +3,8 @@ this project help nigers
 kill niggers and yourself
 my name is niger
 <img width="600" height="572" alt="image" src="https://github.com/user-attachments/assets/704df4ef-f82d-4277-9d05-b9abd8f9f9a5" />
-** i am niga **
+
+**i am niga**
 
 ``` python
 #!/usr/bin/env python3
